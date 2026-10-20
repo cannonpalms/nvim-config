@@ -8,6 +8,7 @@ return {
   { import = "astrocommunity.pack.lua" },
   { import = "astrocommunity.pack.rust" },
   { import = "astrocommunity.completion.copilot-vim-cmp" },
+  { import = "astrocommunity.markdown-and-latex.markview-nvim" },
 
   -- Color Schemes
   -- Use gruvbox dark hard

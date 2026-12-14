@@ -42,37 +42,7 @@ return {
     -- customize language server configuration passed to `vim.lsp.config`
     -- client specific configuration can also go in `lsp/` in your configuration root (see `:h lsp-config`)
     config = {
-      rust_analyzer = {
-        settings = {
-          ["rust-analyzer"] = {
-            -- check = {
-            --   command = "check",
-            -- },
-            diagnostics = {
-              enable = true,
-              disabled = {
-                "unlinked-file",
-              },
-              styleLints = {
-                enabled = true,
-              },
-            },
-            inlayHints = {
-              closureReturnTypeHints = {
-                enable = "with_block",
-              },
-              -- expressionAdjustmentHints = {
-              --   enable = "always",
-              -- },
-              maxLength = 45,
-            },
-            references = {
-              excludeImports = true,
-              excludeTests = true,
-            },
-          },
-        },
-      },
+      -- rust_analyzer is configured in rustaceanvim.lua
     },
     -- customize how language servers are attached
     handlers = {
